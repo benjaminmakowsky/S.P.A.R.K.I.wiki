@@ -1,0 +1,2 @@
+Welcome to the S.P.A.R.K.I wiki!
+This is a self-based project to design a robotics systems. The robot consists of an Arduino based core with currently (5/1/2017) an adafruit motorshield. The eventual goal is to have it be self automated and assist a user in everyday tasks through machine learning, and speech recognition. That however is a long time away. For now is the basics with getting it to respond to user based input on a GUI.
