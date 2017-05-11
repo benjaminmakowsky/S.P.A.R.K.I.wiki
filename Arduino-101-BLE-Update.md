@@ -1,0 +1,2 @@
+**May 11, 2017**
+After spending many many hours attempting to use the IDE QtCreator for windows I discovered that as of Qt 5.8 the Bluetooth API does not support windows and therefore I must resort to the Serial Bluetooth Module until updates are made. However while this is unfortunate it does not truly hinder the project and further adjustments can be made to compensate for the loss of the functionality. Back to the trusty HC-06 Bluetooth module and serial communication method of control.
